@@ -1,0 +1,34 @@
+name: DriveSafe
+options:
+  bundleIdPrefix: com.drivesafe
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    FRAMEWORK_SEARCH_PATHS: "$(inherited) $(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)"
+    OTHER_LDFLAGS: "$(inherited) -framework DriveSafeShared"
+targets:
+  DriveSafe:
+    type: application
+    platform: iOS
+    sources: [DriveSafe]
+    info:
+      path: DriveSafe/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.drivesafe.mobile
+        GENERATE_INFOPLIST_FILE: NO
+    preBuildScripts:
+      - name: Build Kotlin Framework
+        basedOnDependencyAnalysis: false
+        script: |
+          if [ "YES" = "$OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED" ]; then exit 0; fi
+          cd "$SRCROOT/.."
+          ./gradlew :shared:embedAndSignAppleFrameworkForXcode
+schemes:
+  DriveSafe:
+    build:
+      targets:
+        DriveSafe: all

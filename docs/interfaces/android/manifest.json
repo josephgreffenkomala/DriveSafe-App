@@ -1,0 +1,170 @@
+{
+  "app": "DriveSafe",
+  "format": "PNG",
+  "aspectRatio": "20:9",
+  "count": 23,
+  "fixtureData": true,
+  "images": [
+    {
+      "file": "png/01-dashboard-monitoring.png",
+      "title": "Dashboard",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "b7afc46913832d7c26643b586d510de72c97ccf0fcdb6a701db3936536ac2ca8"
+    },
+    {
+      "file": "png/02-notifications.png",
+      "title": "Notifications",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "f0ac23e132f1cc08e7f5ff9cf87e68df6f1a37117d440298784f48b9e2032afa"
+    },
+    {
+      "file": "png/03-sos-call-confirmation.png",
+      "title": "SOS call",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "5da09285a2ab664a9a06e89dcd6c8b81f50044d917c7d65edefe0e5d7e99a5bf"
+    },
+    {
+      "file": "png/04-emergency-contacts.png",
+      "title": "Contact list",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "f2a72c037e08e474b9bf37f98e74b7314d475db95f52aeb2802c7c35734a5132"
+    },
+    {
+      "file": "png/05-add-contact.png",
+      "title": "Add contact",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "1cf39993642547efe5d70de222e86b9fc266725777e9dcb449948b442e513289"
+    },
+    {
+      "file": "png/06-edit-contact-priority.png",
+      "title": "Edit and priority",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "29225973b2fdf501f99f0a4b97e9c8c82f0ca3225705a946db65c9b5cc7d8b97"
+    },
+    {
+      "file": "png/07-delete-contact-confirmation.png",
+      "title": "Delete contact",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "8b5af817d06613f7b099788f496dc2ea45f14098ed7dc0743a46e08286ded817"
+    },
+    {
+      "file": "png/08-sync-and-read-device-contacts.png",
+      "title": "Sync and read back",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "96fb7db87f491ad63af358bb3a28565bd872de1ee0ba28bc1a1487ca7e8ddb3d"
+    },
+    {
+      "file": "png/09-import-device-configuration.png",
+      "title": "Import from device",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "6008301aabd0f8a6ee63c753535f3726599ed84b0bd6891912fd122e00fc1045"
+    },
+    {
+      "file": "png/10-vehicle-owner-countdown-settings.png",
+      "title": "Vehicle settings",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "af2b5afc9802a161391dd7c128cbc0cbf8dd4cc371a7a971ea2aca845a4d6ae0"
+    },
+    {
+      "file": "png/11-sim-balance-ussd.png",
+      "title": "SIM balance",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "7ac69e93ee774798829f5cc51cad8f21c88836a72821908bd41ebd65beafa8ef"
+    },
+    {
+      "file": "png/12-sensor-calibration.png",
+      "title": "Calibration",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "0741a32a8f7e47d7bbb9685d2dc8f15623528e72b1bebbb9d65201689e43f857"
+    },
+    {
+      "file": "png/13-test-sms-confirmation.png",
+      "title": "Test SMS",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "c91dc39b0bf087a3187a42d91db124b70d55fd6f56227a0d68fb743379be1d3e"
+    },
+    {
+      "file": "png/14-accident-simulation-confirmation.png",
+      "title": "Crash simulation",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "810a073373b11f339484fa2e7e5da816b27b1c88fdf60295a7e880bebeb08b22"
+    },
+    {
+      "file": "png/15-accident-countdown-cancel.png",
+      "title": "Accident countdown",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "d76ae9f345f21943c4a96b0e977a001fea81f8e2165aa2ce7cfd8491d7e888b8"
+    },
+    {
+      "file": "png/16-cancellation-confirmed.png",
+      "title": "Alarm cancelled",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "a858f34fcf4020d65cd7fdff88995d46de173f795269766ea82619ffff1daac8"
+    },
+    {
+      "file": "png/17-incident-details-and-location.png",
+      "title": "Incident and location",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "0e85132cce095c987f17d9b414679f02946204beb49296d44fe27a73221f8b8a"
+    },
+    {
+      "file": "png/18-emergency-sending-status.png",
+      "title": "Emergency status",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "3f9df7b25cf308ea5dd633d68ac95edbd06fb28772d3559ddc33b1c9175bfda3"
+    },
+    {
+      "file": "png/19-wifi-sensor-connection.png",
+      "title": "Wi-Fi connection",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "c5304e6b494e4a99d06d67c53c73027d967a589a49d86524dac2cc3304d65e32"
+    },
+    {
+      "file": "png/20-live-sensors-and-axis-reset.png",
+      "title": "Live sensors and reset",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "005e270c1c5ba2d525677991a9180a1a800c2aceb05fb7a39201f3f381bb7c8b"
+    },
+    {
+      "file": "png/21-dashboard-offline.png",
+      "title": "Offline dashboard",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "eef22a95d73b45f68b1b77d42b6746e7fa2c80ffc6da4dcfbd66bc987d67bc71"
+    },
+    {
+      "file": "png/22-bluetooth-pairing.png",
+      "title": "Bluetooth pairing",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "de88b36bf3c4a6c3cf692542e04bae03ae8172d0cf6ea259ebecd235c29416eb"
+    },
+    {
+      "file": "png/23-bluetooth-scan-results.png",
+      "title": "Scan results",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "aed5ea65e9e6e6161a4c7941ed11dd465d76432d876fc10daff747d2295f3978"
+    }
+  ]
+}

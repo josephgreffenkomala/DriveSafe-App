@@ -1,0 +1,21 @@
+.pio
+.vscode/.browse.c_cpp.db*
+include/wifi_credentials.h
+
+# Mobile builds and machine configuration
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+iosApp/Pods/
+iosApp/DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Demo video dependencies and regenerable working audio
+scripts/demo-video/node_modules/
+docs/demo/source/*.wav
+docs/demo/source/voice-*.mp3

@@ -1,0 +1,13 @@
+gradle.projectsEvaluated {
+    def shared = gradle.rootProject.project(':shared')
+    shared.kotlin.sourceSets.getByName('desktopMain').kotlin.srcDir(
+        new File(gradle.rootProject.projectDir, 'scripts/interface-export'))
+    shared.tasks.register('renderFeatureInterfaces', JavaExec) {
+        dependsOn('desktopMainClasses')
+        def compilation = shared.kotlin.targets.getByName('desktop').compilations.getByName('main')
+        classpath(compilation.output.allOutputs, compilation.runtimeDependencyFiles)
+        mainClass.set('com.example.drivesafe.InterfaceExport')
+        workingDir(gradle.rootProject.projectDir)
+        jvmArgs('-Djava.awt.headless=true', '-Xmx768m')
+    }
+}

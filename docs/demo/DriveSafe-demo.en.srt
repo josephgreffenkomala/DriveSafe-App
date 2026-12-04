@@ -1,0 +1,55 @@
+1
+00:00:00,180 --> 00:00:03,702
+A solo ride. An unexpected crash.
+
+2
+00:00:04,180 --> 00:00:06,940
+Meet DriveSafe. Pair your safety device
+
+3
+00:00:06,940 --> 00:00:09,701
+over Bluetooth and choose your vehicle.
+
+4
+00:00:10,180 --> 00:00:12,940
+Add up to five emergency contacts, prioritize
+
+5
+00:00:12,940 --> 00:00:15,701
+family, and save them to the device.
+
+6
+00:00:16,180 --> 00:00:19,153
+Before you ride, check battery, signal, GPS,
+
+7
+00:00:19,153 --> 00:00:21,702
+and live speed in one dashboard.
+
+8
+00:00:22,180 --> 00:00:26,695
+Hold SOS, then confirm a call to your primary contact.
+
+9
+00:00:27,180 --> 00:00:32,007
+When the device detects an accident, the app shows an emergency countdown.
+
+10
+00:00:34,180 --> 00:00:37,704
+False alarm? Cancel, and wait for confirmation.
+
+11
+00:00:38,180 --> 00:00:42,140
+If the countdown expires, the device sends emergency SMS with
+
+12
+00:00:42,140 --> 00:00:45,705
+GPS coordinates. Review impact and location in the app.
+
+13
+00:00:46,180 --> 00:00:51,655
+Check SIM credit, recalibrate sensors, and run controlled emergency tests.
+
+14
+00:00:52,180 --> 00:00:55,951
+DriveSafe. Ready when it matters.

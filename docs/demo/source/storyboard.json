@@ -1,0 +1,300 @@
+{
+  "duration": 57,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4,
+      "tag": "FOR THE RIDE THAT DOESN’T GO TO PLAN",
+      "title": [
+        "A solo ride.",
+        "A sudden crash."
+      ],
+      "accent": "Who knows?",
+      "body": "Meet your connected safety companion.",
+      "chips": [
+        "APP + ESP32 DEVICE"
+      ],
+      "image": "06-home",
+      "voice": "A solo ride. An unexpected crash."
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "tag": "01 / CONNECT",
+      "title": [
+        "Your ride.",
+        "Your safety device."
+      ],
+      "accent": "One connection.",
+      "body": "Pair over Bluetooth. Choose your vehicle.",
+      "chips": [
+        "BLUETOOTH LE",
+        "BIKE · MOTORBIKE · CAR"
+      ],
+      "image": "01-pair",
+      "voice": "Meet DriveSafe. Pair your safety device over Bluetooth and choose your vehicle."
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "tag": "02 / CHOOSE YOUR PEOPLE",
+      "title": [
+        "Keep your people",
+        "in the loop."
+      ],
+      "accent": "Up to five contacts.",
+      "body": "Add family. Set priority. Save to the device.",
+      "chips": [
+        "5 EMERGENCY CONTACTS",
+        "DEVICE SYNC"
+      ],
+      "image": "04-contacts",
+      "voice": "Add up to five emergency contacts, prioritize family, and save them to the device."
+    },
+    {
+      "start": 16,
+      "end": 22,
+      "tag": "03 / RIDE WITH VISIBILITY",
+      "title": [
+        "Know your status.",
+        "At a glance."
+      ],
+      "accent": "Ready to ride.",
+      "body": "Battery, signal, detection, GPS and live speed.",
+      "chips": [
+        "LIVE DEVICE STATUS",
+        "FOREGROUND MONITORING"
+      ],
+      "image": "home-speed-42",
+      "voice": "Before you ride, check battery, signal, GPS, and live speed in one dashboard."
+    },
+    {
+      "start": 22,
+      "end": 27,
+      "tag": "04 / REACH OUT",
+      "title": [
+        "Need help",
+        "right now?"
+      ],
+      "accent": "Hold SOS.",
+      "body": "Hold for 3 seconds, confirm, then open the dialer.",
+      "chips": [
+        "PRIMARY CONTACT",
+        "CALL CONFIRMATION"
+      ],
+      "image": "06-home",
+      "voice": "Hold SOS, then confirm a call to your primary contact."
+    },
+    {
+      "start": 27,
+      "end": 34,
+      "tag": "05 / ACCIDENT RESPONSE",
+      "title": [
+        "An impact.",
+        "A clear alert."
+      ],
+      "accent": "Time to respond.",
+      "body": "The device detects. The app shows the countdown.",
+      "chips": [
+        "DEVICE-TRIGGERED ALERT",
+        "CUSTOM COUNTDOWN"
+      ],
+      "image": "countdown-12",
+      "color": "#ff666c",
+      "voice": "When the device detects an accident, the app shows an emergency countdown."
+    },
+    {
+      "start": 34,
+      "end": 38,
+      "tag": "06 / FALSE ALARM",
+      "title": [
+        "You’re okay."
+      ],
+      "accent": "Let it know.",
+      "body": "Cancel the alarm. Wait for device confirmation.",
+      "chips": [
+        "CONFIRMED CANCELLATION"
+      ],
+      "image": "09-cancelled",
+      "color": "#61e6ae",
+      "voice": "False alarm? Cancel, and wait for confirmation."
+    },
+    {
+      "start": 38,
+      "end": 46,
+      "tag": "07 / IF THE ALERT IS NOT CANCELLED",
+      "title": [
+        "Help starts with",
+        "the right details."
+      ],
+      "accent": "Location. Impact.",
+      "body": "The device sends emergency SMS with GPS coordinates.",
+      "chips": [
+        "GPS LOCATION",
+        "IMPACT DETAILS",
+        "CONTACT PRIORITY"
+      ],
+      "image": "10-incident",
+      "color": "#ff8b84",
+      "voice": "If the countdown expires, the device sends emergency SMS with GPS coordinates. Review impact and location in the app."
+    },
+    {
+      "start": 46,
+      "end": 52,
+      "tag": "08 / STAY PREPARED",
+      "title": [
+        "Check it.",
+        "Test it."
+      ],
+      "accent": "Keep it ready.",
+      "body": "SIM credit, sensor calibration and controlled tests.",
+      "chips": [
+        "SIM BALANCE",
+        "CALIBRATION",
+        "TEST SMS"
+      ],
+      "image": "08-tools-long",
+      "voice": "Check SIM credit, recalibrate sensors, and run controlled emergency tests."
+    },
+    {
+      "start": 52,
+      "end": 57,
+      "tag": "DRIVESAFE / APP + CONNECTED DEVICE",
+      "title": [
+        "Connected to",
+        "your ride."
+      ],
+      "accent": "Ready when it matters.",
+      "body": "For daily commutes, solo trips and the people waiting.",
+      "chips": [
+        "DriveSafe"
+      ],
+      "image": "06-home",
+      "voice": "DriveSafe. Ready when it matters."
+    }
+  ],
+  "audioMeta": [
+    {
+      "file": "/home/joseph/Projects/olivia-figma/DriveSafe-App/docs/demo/source/voice-0.wav",
+      "start": 0.18,
+      "duration": 3.522396
+    },
+    {
+      "file": "/home/joseph/Projects/olivia-figma/DriveSafe-App/docs/demo/source/voice-1.wav",
+      "start": 4.18,
+      "duration": 5.520729
+    },
+    {
+      "file": "/home/joseph/Projects/olivia-figma/DriveSafe-App/docs/demo/source/voice-2.wav",
+      "start": 10.18,
+      "duration": 5.520729
+    },
+    {
+      "file": "/home/joseph/Projects/olivia-figma/DriveSafe-App/docs/demo/source/voice-3.wav",
+      "start": 16.18,
+      "duration": 5.521667
+    },
+    {
+      "file": "/home/joseph/Projects/olivia-figma/DriveSafe-App/docs/demo/source/voice-4.wav",
+      "start": 22.18,
+      "duration": 4.514667
+    },
+    {
+      "file": "/home/joseph/Projects/olivia-figma/DriveSafe-App/docs/demo/source/voice-5.wav",
+      "start": 27.18,
+      "duration": 4.826667
+    },
+    {
+      "file": "/home/joseph/Projects/olivia-figma/DriveSafe-App/docs/demo/source/voice-6.wav",
+      "start": 34.18,
+      "duration": 3.524167
+    },
+    {
+      "file": "/home/joseph/Projects/olivia-figma/DriveSafe-App/docs/demo/source/voice-7.wav",
+      "start": 38.18,
+      "duration": 7.524604
+    },
+    {
+      "file": "/home/joseph/Projects/olivia-figma/DriveSafe-App/docs/demo/source/voice-8.wav",
+      "start": 46.18,
+      "duration": 5.474667
+    },
+    {
+      "file": "/home/joseph/Projects/olivia-figma/DriveSafe-App/docs/demo/source/voice-9.wav",
+      "start": 52.18,
+      "duration": 3.770667
+    }
+  ],
+  "captionCues": [
+    {
+      "start": 0.18,
+      "end": 3.7023960000000002,
+      "text": "A solo ride. An unexpected crash."
+    },
+    {
+      "start": 4.18,
+      "end": 6.940364499999999,
+      "text": "Meet DriveSafe. Pair your safety device"
+    },
+    {
+      "start": 6.940364499999999,
+      "end": 9.700728999999999,
+      "text": "over Bluetooth and choose your vehicle."
+    },
+    {
+      "start": 10.18,
+      "end": 12.9403645,
+      "text": "Add up to five emergency contacts, prioritize"
+    },
+    {
+      "start": 12.9403645,
+      "end": 15.700728999999999,
+      "text": "family, and save them to the device."
+    },
+    {
+      "start": 16.18,
+      "end": 19.153205307692307,
+      "text": "Before you ride, check battery, signal, GPS,"
+    },
+    {
+      "start": 19.153205307692307,
+      "end": 21.701667,
+      "text": "and live speed in one dashboard."
+    },
+    {
+      "start": 22.18,
+      "end": 26.694667,
+      "text": "Hold SOS, then confirm a call to your primary contact."
+    },
+    {
+      "start": 27.18,
+      "end": 32.006667,
+      "text": "When the device detects an accident, the app shows an emergency countdown."
+    },
+    {
+      "start": 34.18,
+      "end": 37.704167,
+      "text": "False alarm? Cancel, and wait for confirmation."
+    },
+    {
+      "start": 38.18,
+      "end": 42.14031789473684,
+      "text": "If the countdown expires, the device sends emergency SMS with"
+    },
+    {
+      "start": 42.14031789473684,
+      "end": 45.704603999999996,
+      "text": "GPS coordinates. Review impact and location in the app."
+    },
+    {
+      "start": 46.18,
+      "end": 51.654667,
+      "text": "Check SIM credit, recalibrate sensors, and run controlled emergency tests."
+    },
+    {
+      "start": 52.18,
+      "end": 55.950667,
+      "text": "DriveSafe. Ready when it matters."
+    }
+  ]
+}

@@ -1,0 +1,1031 @@
+[
+  {
+    "name": "f5_1066_container",
+    "url": "https://www.figma.com/api/mcp/asset/078f8a5f-d9ac-48b7-9383-a6740541d585.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgContainer",
+    "width": 17,
+    "height": 20,
+    "local": "assets/figma/f5_1066_container.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_container.png",
+    "sha256": "4afed29c945bb5246b5b8e8b8f2fc2b5d6f2d9ef1791681a032f9626d49e6805",
+    "nodes": [
+      "5:1080"
+    ]
+  },
+  {
+    "name": "f5_1066_container1",
+    "url": "https://www.figma.com/api/mcp/asset/ffdeb05a-f610-4bfe-bcf2-138ebaa1c960.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgContainer1",
+    "width": 13,
+    "height": 20,
+    "local": "assets/figma/f5_1066_container1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_container1.png",
+    "sha256": "e693d34441fde618da891b7859ccdceca0e81e8271ba5071c2b7894cc98a9fce",
+    "nodes": [
+      "5:1251"
+    ]
+  },
+  {
+    "name": "f5_1066_container2",
+    "url": "https://www.figma.com/api/mcp/asset/c1062071-3977-4073-a9f4-60982b94c0e4.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgContainer2",
+    "width": 15,
+    "height": 16,
+    "local": "assets/figma/f5_1066_container2.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_container2.png",
+    "sha256": "b4686aa361e6e0cad57831d8c7a65295ab110bad4e51549ab7bacc876e6b408b",
+    "nodes": [
+      "5:1256"
+    ]
+  },
+  {
+    "name": "f5_1066_margin",
+    "url": "https://www.figma.com/api/mcp/asset/7abb64f2-8187-4aa5-90d0-bb50b7c48a6e.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgMargin",
+    "width": 24,
+    "height": 18,
+    "local": "assets/figma/f5_1066_margin.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_margin.png",
+    "sha256": "907b24c029802e79a294f6ecec98b03f84684d4e536fc67a88d0195f39fff181",
+    "nodes": [
+      "6:1309"
+    ]
+  },
+  {
+    "name": "f5_1066_container3",
+    "url": "https://www.figma.com/api/mcp/asset/a243b188-82da-4cff-96b9-23d5fa1d32e7.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgContainer3",
+    "width": 24,
+    "height": 14,
+    "local": "assets/figma/f5_1066_container3.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_container3.png",
+    "sha256": "469bbd195b48b7e7f18b8c9c11b625b7072bf75f38db2119e79345a2b9c8d5f0",
+    "nodes": [
+      "6:1300"
+    ]
+  },
+  {
+    "name": "f5_1066_margin1",
+    "url": "https://www.figma.com/api/mcp/asset/a7038672-bdc8-4d8d-817b-3fc5f5c71e7d.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgMargin1",
+    "width": 24,
+    "height": 23,
+    "local": "assets/figma/f5_1066_margin1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_margin1.png",
+    "sha256": "a51f3d7f60d55caad7d54a444e621ed6fb31c45bc19e7ad046493258dc611715",
+    "nodes": [
+      "6:1471"
+    ]
+  },
+  {
+    "name": "f5_1066_margin2",
+    "url": "https://www.figma.com/api/mcp/asset/2eb63cd9-a9ab-4599-92f0-798a3fcc1df3.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgMargin2",
+    "width": 21.9,
+    "height": 21.9,
+    "local": "assets/figma/f5_1066_margin2.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_margin2.png",
+    "sha256": "c53deff8ec7f81fd55fabe7d301ac1fb9ef5f50f2446783184dda813fcd26a57",
+    "nodes": [
+      "6:1478"
+    ]
+  },
+  {
+    "name": "f5_1066_icon",
+    "url": "https://www.figma.com/api/mcp/asset/4c44c94b-5eee-4eae-995c-eb10e0eae576.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgIcon",
+    "width": 20.0017,
+    "height": 16,
+    "local": "assets/figma/f5_1066_icon.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_icon.png",
+    "sha256": "2dfece3252ab3468756ea075cec298a3665f0aca5cc36f9770a3ea187546583c",
+    "nodes": [
+      "6:1486"
+    ]
+  },
+  {
+    "name": "f5_1066_icon1",
+    "url": "https://www.figma.com/api/mcp/asset/1585a5d7-02d2-4d85-ae14-c65124bd157a.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgIcon1",
+    "width": 33,
+    "height": 41,
+    "local": "assets/figma/f5_1066_icon1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_icon1.png",
+    "sha256": "3be5940788f9ca58deacebe81699d995c3487398ce8ceff995a8da4e91059360",
+    "nodes": [
+      "6:1803"
+    ]
+  },
+  {
+    "name": "f5_1066_container4",
+    "url": "https://www.figma.com/api/mcp/asset/db0fc1bb-b2c3-4691-bec7-cd8b979749ec.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgContainer4",
+    "width": 23.325,
+    "height": 36,
+    "local": "assets/figma/f5_1066_container4.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_container4.png",
+    "sha256": "4fd23549f886c7082b42a176ff68856ff677b29ff4da4da786a46d0bb2456f8e",
+    "nodes": [
+      "5:1158"
+    ]
+  },
+  {
+    "name": "f5_1066_icon2",
+    "url": "https://www.figma.com/api/mcp/asset/5d0b5fdf-62fc-430a-9931-b4059515f7c7.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgIcon2",
+    "width": 20,
+    "height": 24,
+    "local": "assets/figma/f5_1066_icon2.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_icon2.png",
+    "sha256": "6b97614268dd57059cf662cd17bf11a613a097c019a200d462d67e0b9437c9f5",
+    "nodes": [
+      "6:1328"
+    ]
+  },
+  {
+    "name": "f5_1066_container5",
+    "url": "https://www.figma.com/api/mcp/asset/91e14ec8-41b6-4c7d-b7b6-9b02e5608b03.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgContainer5",
+    "width": 16,
+    "height": 20,
+    "local": "assets/figma/f5_1066_container5.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_container5.png",
+    "sha256": "2f1a878a53d53b99a8072b6f694248a8bbb3307c622f72565109a30b5061c153",
+    "nodes": [
+      "5:1172"
+    ]
+  },
+  {
+    "name": "f5_1066_container6",
+    "url": "https://www.figma.com/api/mcp/asset/50a20098-eb25-4c62-9323-6064595249d2.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgContainer6",
+    "width": 18,
+    "height": 18,
+    "local": "assets/figma/f5_1066_container6.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_container6.png",
+    "sha256": "8e56f6560a2d015f8de222594d38afc89df0c55ef617c8574a40da3e7f0f8fd6",
+    "nodes": [
+      "5:1177"
+    ]
+  },
+  {
+    "name": "f5_1066_container7",
+    "url": "https://www.figma.com/api/mcp/asset/cc41a5c7-5bdf-46eb-9cae-2baa82ae348b.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgContainer7",
+    "width": 24,
+    "height": 18,
+    "local": "assets/figma/f5_1066_container7.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_container7.png",
+    "sha256": "ff15dfcef7a2b040934b593096a8926e14510d9e991f301c4e72f1460f2ca92c",
+    "nodes": [
+      "5:1182"
+    ]
+  },
+  {
+    "name": "f5_1066_container8",
+    "url": "https://www.figma.com/api/mcp/asset/8841688c-529f-4592-8b41-413a85db9257.svg",
+    "screen": "5:1066",
+    "sourceVariable": "imgContainer8",
+    "width": 22,
+    "height": 22,
+    "local": "assets/figma/f5_1066_container8.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f5_1066_container8.png",
+    "sha256": "035f98194e38c627c51dfbd97ca0a3f09565ec7ce62c3ebc9ca1f4c25e1cdd07",
+    "nodes": [
+      "5:1187"
+    ]
+  },
+  {
+    "name": "f6_1336_container",
+    "url": "https://www.figma.com/api/mcp/asset/0176a57e-81f9-4561-9815-0345c0d9107c.svg",
+    "screen": "6:1336",
+    "sourceVariable": "imgContainer",
+    "width": 17,
+    "height": 20,
+    "local": "assets/figma/f6_1336_container.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1336_container.png",
+    "sha256": "1694929ac15bdeb428d67e6935df78d14c69fe9f0da04a81c17bc2f65126c005",
+    "nodes": [
+      "6:1340"
+    ]
+  },
+  {
+    "name": "f6_1336_icon",
+    "url": "https://www.figma.com/api/mcp/asset/5e708c6b-c0d5-46b0-97b4-e9a81935421f.svg",
+    "screen": "6:1336",
+    "sourceVariable": "imgIcon",
+    "width": 20,
+    "height": 24,
+    "local": "assets/figma/f6_1336_icon.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1336_icon.png",
+    "sha256": "6b97614268dd57059cf662cd17bf11a613a097c019a200d462d67e0b9437c9f5",
+    "nodes": [
+      "6:1435"
+    ]
+  },
+  {
+    "name": "f6_1336_container1",
+    "url": "https://www.figma.com/api/mcp/asset/ac8a1488-546b-4720-b00b-f3c40239846a.svg",
+    "screen": "6:1336",
+    "sourceVariable": "imgContainer1",
+    "width": 16,
+    "height": 20,
+    "local": "assets/figma/f6_1336_container1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1336_container1.png",
+    "sha256": "2f1a878a53d53b99a8072b6f694248a8bbb3307c622f72565109a30b5061c153",
+    "nodes": [
+      "6:1439"
+    ]
+  },
+  {
+    "name": "f6_1336_container2",
+    "url": "https://www.figma.com/api/mcp/asset/ceeedf2b-ce31-47e2-9d38-b3269345d83a.svg",
+    "screen": "6:1336",
+    "sourceVariable": "imgContainer2",
+    "width": 18,
+    "height": 18,
+    "local": "assets/figma/f6_1336_container2.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1336_container2.png",
+    "sha256": "8e56f6560a2d015f8de222594d38afc89df0c55ef617c8574a40da3e7f0f8fd6",
+    "nodes": [
+      "6:1444"
+    ]
+  },
+  {
+    "name": "f6_1336_container3",
+    "url": "https://www.figma.com/api/mcp/asset/7ceb405d-251b-4fb1-ac46-1dcab821d5a3.svg",
+    "screen": "6:1336",
+    "sourceVariable": "imgContainer3",
+    "width": 24,
+    "height": 18,
+    "local": "assets/figma/f6_1336_container3.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1336_container3.png",
+    "sha256": "ff15dfcef7a2b040934b593096a8926e14510d9e991f301c4e72f1460f2ca92c",
+    "nodes": [
+      "6:1449"
+    ]
+  },
+  {
+    "name": "f6_1336_container4",
+    "url": "https://www.figma.com/api/mcp/asset/b37d1cb0-6c5d-4c0e-b24c-ccdfad1cfcb8.svg",
+    "screen": "6:1336",
+    "sourceVariable": "imgContainer4",
+    "width": 22,
+    "height": 22,
+    "local": "assets/figma/f6_1336_container4.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1336_container4.png",
+    "sha256": "035f98194e38c627c51dfbd97ca0a3f09565ec7ce62c3ebc9ca1f4c25e1cdd07",
+    "nodes": [
+      "6:1454"
+    ]
+  },
+  {
+    "name": "f9_1827_container",
+    "url": "https://www.figma.com/api/mcp/asset/36fbc1ce-f737-4bd6-b971-5861b5cbbd00.svg",
+    "screen": "9:1827",
+    "sourceVariable": "imgContainer",
+    "width": 19.25,
+    "height": 21,
+    "local": "assets/figma/f9_1827_container.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f9_1827_container.png",
+    "sha256": "51634253560fc93def0e4f98f9fc4aed34c989f9754fed41222557efb71eb875",
+    "nodes": [
+      "9:1987",
+      "9:2003",
+      "25:2456"
+    ]
+  },
+  {
+    "name": "f9_1827_container1",
+    "url": "https://www.figma.com/api/mcp/asset/98078a2d-c98e-4ef2-a644-3848dd9db91e.svg",
+    "screen": "9:1827",
+    "sourceVariable": "imgContainer1",
+    "width": 18,
+    "height": 18,
+    "local": "assets/figma/f9_1827_container1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f9_1827_container1.png",
+    "sha256": "c68e4bf76853798ad5dc1f3c4b881d118c7df4a01f572f88dfa723db6b27b8cc",
+    "nodes": [
+      "25:2267"
+    ]
+  },
+  {
+    "name": "f9_1827_margin",
+    "url": "https://www.figma.com/api/mcp/asset/2f3eb7b3-e878-4ecb-8d02-1e1e1f56b619.svg",
+    "screen": "9:1827",
+    "sourceVariable": "imgMargin",
+    "width": 20,
+    "height": 24,
+    "local": "assets/figma/f9_1827_margin.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f9_1827_margin.png",
+    "sha256": "013dd761ec977f3e1eb5e80f552ac1fe67edd98adae19feb1835b276ee798fd9",
+    "nodes": [
+      "9:1966"
+    ]
+  },
+  {
+    "name": "f9_1827_icon",
+    "url": "https://www.figma.com/api/mcp/asset/484ad5c9-bffd-4f94-a0b5-06ad96bee185.svg",
+    "screen": "9:1827",
+    "sourceVariable": "imgIcon",
+    "width": 20,
+    "height": 24,
+    "local": "assets/figma/f9_1827_icon.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f9_1827_icon.png",
+    "sha256": "6b97614268dd57059cf662cd17bf11a613a097c019a200d462d67e0b9437c9f5",
+    "nodes": [
+      "9:1935"
+    ]
+  },
+  {
+    "name": "f9_1827_container2",
+    "url": "https://www.figma.com/api/mcp/asset/37121ae8-e033-4a4c-bd55-06cb030aa320.svg",
+    "screen": "9:1827",
+    "sourceVariable": "imgContainer2",
+    "width": 16,
+    "height": 20,
+    "local": "assets/figma/f9_1827_container2.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f9_1827_container2.png",
+    "sha256": "2f1a878a53d53b99a8072b6f694248a8bbb3307c622f72565109a30b5061c153",
+    "nodes": [
+      "9:1939"
+    ]
+  },
+  {
+    "name": "f9_1827_container3",
+    "url": "https://www.figma.com/api/mcp/asset/e2865739-2961-4b4d-b0e2-9f9e52958cd8.svg",
+    "screen": "9:1827",
+    "sourceVariable": "imgContainer3",
+    "width": 18,
+    "height": 18,
+    "local": "assets/figma/f9_1827_container3.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f9_1827_container3.png",
+    "sha256": "8fed933d5a1a86610e7758f40e1e766ffcbf770ba63a9ab64072803f4bbf5410",
+    "nodes": [
+      "25:2212"
+    ]
+  },
+  {
+    "name": "f9_1827_container4",
+    "url": "https://www.figma.com/api/mcp/asset/0e552a17-9b05-435c-acb9-6d0d1dc6d3d2.svg",
+    "screen": "9:1827",
+    "sourceVariable": "imgContainer4",
+    "width": 24,
+    "height": 18,
+    "local": "assets/figma/f9_1827_container4.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f9_1827_container4.png",
+    "sha256": "5f864aed8d616298d05e88bab6ed7d326724a29195db2dc29dd468ccdfffa8fd",
+    "nodes": [
+      "25:2218"
+    ]
+  },
+  {
+    "name": "f9_1827_container5",
+    "url": "https://www.figma.com/api/mcp/asset/c421d411-1af6-420d-a007-849994ee9639.svg",
+    "screen": "9:1827",
+    "sourceVariable": "imgContainer5",
+    "width": 22,
+    "height": 22,
+    "local": "assets/figma/f9_1827_container5.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f9_1827_container5.png",
+    "sha256": "035f98194e38c627c51dfbd97ca0a3f09565ec7ce62c3ebc9ca1f4c25e1cdd07",
+    "nodes": [
+      "25:2224"
+    ]
+  },
+  {
+    "name": "f25_2103_container",
+    "url": "https://www.figma.com/api/mcp/asset/9c187fa9-88f0-4f11-847c-9662965c1635.svg",
+    "screen": "25:2103",
+    "sourceVariable": "imgContainer",
+    "width": 18,
+    "height": 18,
+    "local": "assets/figma/f25_2103_container.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2103_container.png",
+    "sha256": "0822cde19ab85aa2c102c9c243ea1dff08642de9353142da696a9afe2ed6e8b9",
+    "nodes": [
+      "25:2263"
+    ]
+  },
+  {
+    "name": "f25_2103_container1",
+    "url": "https://www.figma.com/api/mcp/asset/48ab1618-0255-4ec4-a5a5-654be1793e66.svg",
+    "screen": "25:2103",
+    "sourceVariable": "imgContainer1",
+    "width": 19.25,
+    "height": 21,
+    "local": "assets/figma/f25_2103_container1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2103_container1.png",
+    "sha256": "51634253560fc93def0e4f98f9fc4aed34c989f9754fed41222557efb71eb875",
+    "nodes": [
+      "25:2114",
+      "25:2130",
+      "25:2461"
+    ]
+  },
+  {
+    "name": "f25_2103_container2",
+    "url": "https://www.figma.com/api/mcp/asset/3bd1c851-e1db-4099-a642-333301ba0dfe.svg",
+    "screen": "25:2103",
+    "sourceVariable": "imgContainer2",
+    "width": 16,
+    "height": 18,
+    "local": "assets/figma/f25_2103_container2.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2103_container2.png",
+    "sha256": "95b663b265702c50e89484a7d8f5e3f6646cccae81d99d486810858621fb77ed",
+    "nodes": [
+      "25:2126",
+      "25:2142",
+      "25:2471"
+    ]
+  },
+  {
+    "name": "f25_2103_container3",
+    "url": "https://www.figma.com/api/mcp/asset/ce6f203e-10da-4330-b2dc-8c7e3e059162.svg",
+    "screen": "25:2103",
+    "sourceVariable": "imgContainer3",
+    "width": 22,
+    "height": 16,
+    "local": "assets/figma/f25_2103_container3.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2103_container3.png",
+    "sha256": "244d1a0f9e6fc04bb1689ccfd53fa351e74962e3a0695656ede4f5e5791f9724",
+    "nodes": [
+      "25:2162"
+    ]
+  },
+  {
+    "name": "f25_2103_icon",
+    "url": "https://www.figma.com/api/mcp/asset/77b34f62-c257-4a19-a76a-b6e1cf4ebdbc.svg",
+    "screen": "25:2103",
+    "sourceVariable": "imgIcon",
+    "width": 20,
+    "height": 24,
+    "local": "assets/figma/f25_2103_icon.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2103_icon.png",
+    "sha256": "6b97614268dd57059cf662cd17bf11a613a097c019a200d462d67e0b9437c9f5",
+    "nodes": [
+      "25:2177"
+    ]
+  },
+  {
+    "name": "f25_2103_container4",
+    "url": "https://www.figma.com/api/mcp/asset/ed3d3791-0ceb-4780-a31b-583a3d433bf6.svg",
+    "screen": "25:2103",
+    "sourceVariable": "imgContainer4",
+    "width": 16,
+    "height": 20,
+    "local": "assets/figma/f25_2103_container4.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2103_container4.png",
+    "sha256": "2f1a878a53d53b99a8072b6f694248a8bbb3307c622f72565109a30b5061c153",
+    "nodes": [
+      "25:2181"
+    ]
+  },
+  {
+    "name": "f25_2103_container5",
+    "url": "https://www.figma.com/api/mcp/asset/42c9b901-4b32-4694-aa23-3317151027c4.svg",
+    "screen": "25:2103",
+    "sourceVariable": "imgContainer5",
+    "width": 18,
+    "height": 18,
+    "local": "assets/figma/f25_2103_container5.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2103_container5.png",
+    "sha256": "8fed933d5a1a86610e7758f40e1e766ffcbf770ba63a9ab64072803f4bbf5410",
+    "nodes": [
+      "25:2239"
+    ]
+  },
+  {
+    "name": "f25_2103_container6",
+    "url": "https://www.figma.com/api/mcp/asset/8d75caec-0640-4e4f-b550-b7cbb7630bea.svg",
+    "screen": "25:2103",
+    "sourceVariable": "imgContainer6",
+    "width": 24,
+    "height": 18,
+    "local": "assets/figma/f25_2103_container6.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2103_container6.png",
+    "sha256": "5f864aed8d616298d05e88bab6ed7d326724a29195db2dc29dd468ccdfffa8fd",
+    "nodes": [
+      "25:2245"
+    ]
+  },
+  {
+    "name": "f25_2103_container7",
+    "url": "https://www.figma.com/api/mcp/asset/c8a23392-7fca-4139-b2da-bc6f4224e4a0.svg",
+    "screen": "25:2103",
+    "sourceVariable": "imgContainer7",
+    "width": 22,
+    "height": 22,
+    "local": "assets/figma/f25_2103_container7.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2103_container7.png",
+    "sha256": "035f98194e38c627c51dfbd97ca0a3f09565ec7ce62c3ebc9ca1f4c25e1cdd07",
+    "nodes": [
+      "25:2251"
+    ]
+  },
+  {
+    "name": "f6_1499_icon",
+    "url": "https://www.figma.com/api/mcp/asset/ed210c0a-33e4-4984-9226-b8407210d3fd.svg",
+    "screen": "6:1499",
+    "sourceVariable": "imgIcon",
+    "width": 20,
+    "height": 24,
+    "local": "assets/figma/f6_1499_icon.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1499_icon.png",
+    "sha256": "6b97614268dd57059cf662cd17bf11a613a097c019a200d462d67e0b9437c9f5",
+    "nodes": [
+      "6:1599"
+    ]
+  },
+  {
+    "name": "f6_1499_container",
+    "url": "https://www.figma.com/api/mcp/asset/0d68f276-2a87-4b3c-b610-7b815e812e48.svg",
+    "screen": "6:1499",
+    "sourceVariable": "imgContainer",
+    "width": 16,
+    "height": 20,
+    "local": "assets/figma/f6_1499_container.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1499_container.png",
+    "sha256": "2f1a878a53d53b99a8072b6f694248a8bbb3307c622f72565109a30b5061c153",
+    "nodes": [
+      "6:1603"
+    ]
+  },
+  {
+    "name": "f6_1499_container1",
+    "url": "https://www.figma.com/api/mcp/asset/df0fb979-c831-4595-8c12-6c6d39291942.svg",
+    "screen": "6:1499",
+    "sourceVariable": "imgContainer1",
+    "width": 44,
+    "height": 44,
+    "local": "assets/figma/f6_1499_container1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1499_container1.png",
+    "sha256": "17e4593c2f0553a7b3e4e004d7c6735e60be0f29bf0c10799cb4776d8f2ac6a4",
+    "nodes": [
+      "6:1640"
+    ]
+  },
+  {
+    "name": "f6_1499_container2",
+    "url": "https://www.figma.com/api/mcp/asset/5b9936d2-a8d7-49f6-81f8-38af1db6af52.svg",
+    "screen": "6:1499",
+    "sourceVariable": "imgContainer2",
+    "width": 18,
+    "height": 16,
+    "local": "assets/figma/f6_1499_container2.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1499_container2.png",
+    "sha256": "2e8620cae76388e380214e7397e19b06dca944f93eb685a0412d3f62022c3f7f",
+    "nodes": [
+      "6:1651"
+    ]
+  },
+  {
+    "name": "f6_1499_image",
+    "url": "https://www.figma.com/api/mcp/asset/0be5fc13-ef86-4d05-82b7-ad7a784d9a02.svg",
+    "screen": "6:1499",
+    "sourceVariable": "imgImage",
+    "width": 24,
+    "height": 24,
+    "local": "assets/figma/f6_1499_image.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1499_image.png",
+    "sha256": "fc90fc95ad45ca0d0c63ede772ae869f8f8cbb76ca93d20e47bc50e4f8ba9338",
+    "nodes": [
+      "6:1659"
+    ]
+  },
+  {
+    "name": "f6_1499_container3",
+    "url": "https://www.figma.com/api/mcp/asset/1cd03fa9-69e0-4a61-931c-3c9cd270ef49.svg",
+    "screen": "6:1499",
+    "sourceVariable": "imgContainer3",
+    "width": 10,
+    "height": 5,
+    "local": "assets/figma/f6_1499_container3.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1499_container3.png",
+    "sha256": "dc8d551fcb62c6a58b7ec118efa61fa895e09870a9519abeb20278529feed834",
+    "nodes": [
+      "6:1663"
+    ]
+  },
+  {
+    "name": "f6_1499_container4",
+    "url": "https://www.figma.com/api/mcp/asset/ba59706d-c7da-4989-9f32-61b005244c69.svg",
+    "screen": "6:1499",
+    "sourceVariable": "imgContainer4",
+    "width": 18,
+    "height": 18,
+    "local": "assets/figma/f6_1499_container4.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1499_container4.png",
+    "sha256": "8fed933d5a1a86610e7758f40e1e766ffcbf770ba63a9ab64072803f4bbf5410",
+    "nodes": [
+      "9:2053"
+    ]
+  },
+  {
+    "name": "f6_1499_container5",
+    "url": "https://www.figma.com/api/mcp/asset/1a47176c-526a-47a5-adc6-0ef01a87b7a1.svg",
+    "screen": "6:1499",
+    "sourceVariable": "imgContainer5",
+    "width": 24,
+    "height": 18,
+    "local": "assets/figma/f6_1499_container5.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1499_container5.png",
+    "sha256": "ff15dfcef7a2b040934b593096a8926e14510d9e991f301c4e72f1460f2ca92c",
+    "nodes": [
+      "9:2059"
+    ]
+  },
+  {
+    "name": "f6_1499_container6",
+    "url": "https://www.figma.com/api/mcp/asset/18daef57-9596-4291-a89d-4322b6f09d71.svg",
+    "screen": "6:1499",
+    "sourceVariable": "imgContainer6",
+    "width": 22,
+    "height": 22,
+    "local": "assets/figma/f6_1499_container6.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1499_container6.png",
+    "sha256": "167dee8141d2564a7b12649115b91b01488589611b28945a5d3ae83093b14828",
+    "nodes": [
+      "9:2065"
+    ]
+  },
+  {
+    "name": "f6_1688_icon",
+    "url": "https://www.figma.com/api/mcp/asset/45d0516b-3741-478a-bb29-2bf5618479b3.svg",
+    "screen": "6:1688",
+    "sourceVariable": "imgIcon",
+    "width": 20,
+    "height": 24,
+    "local": "assets/figma/f6_1688_icon.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1688_icon.png",
+    "sha256": "6b97614268dd57059cf662cd17bf11a613a097c019a200d462d67e0b9437c9f5",
+    "nodes": [
+      "6:1693"
+    ]
+  },
+  {
+    "name": "f6_1688_container",
+    "url": "https://www.figma.com/api/mcp/asset/0edef9d6-2a01-4dd1-a7a0-b9097f5d4b24.svg",
+    "screen": "6:1688",
+    "sourceVariable": "imgContainer",
+    "width": 16,
+    "height": 20,
+    "local": "assets/figma/f6_1688_container.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1688_container.png",
+    "sha256": "2f1a878a53d53b99a8072b6f694248a8bbb3307c622f72565109a30b5061c153",
+    "nodes": [
+      "6:1697"
+    ]
+  },
+  {
+    "name": "f6_1688_container1",
+    "url": "https://www.figma.com/api/mcp/asset/4f64b156-c796-418c-9815-dd1c24dca7d6.svg",
+    "screen": "6:1688",
+    "sourceVariable": "imgContainer1",
+    "width": 44,
+    "height": 44,
+    "local": "assets/figma/f6_1688_container1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1688_container1.png",
+    "sha256": "17e4593c2f0553a7b3e4e004d7c6735e60be0f29bf0c10799cb4776d8f2ac6a4",
+    "nodes": [
+      "6:1706"
+    ]
+  },
+  {
+    "name": "f6_1688_container2",
+    "url": "https://www.figma.com/api/mcp/asset/fa64e1ab-bcad-4017-bc74-9f9fc89aa3e2.svg",
+    "screen": "6:1688",
+    "sourceVariable": "imgContainer2",
+    "width": 18,
+    "height": 16,
+    "local": "assets/figma/f6_1688_container2.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1688_container2.png",
+    "sha256": "2e8620cae76388e380214e7397e19b06dca944f93eb685a0412d3f62022c3f7f",
+    "nodes": [
+      "6:1723"
+    ]
+  },
+  {
+    "name": "f6_1688_image",
+    "url": "https://www.figma.com/api/mcp/asset/821f942c-cddf-4977-b68c-8dfb5a770c0a.svg",
+    "screen": "6:1688",
+    "sourceVariable": "imgImage",
+    "width": 24,
+    "height": 24,
+    "local": "assets/figma/f6_1688_image.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1688_image.png",
+    "sha256": "fc90fc95ad45ca0d0c63ede772ae869f8f8cbb76ca93d20e47bc50e4f8ba9338",
+    "nodes": [
+      "6:1731"
+    ]
+  },
+  {
+    "name": "f6_1688_container3",
+    "url": "https://www.figma.com/api/mcp/asset/e05eb048-a648-4ad0-88d2-5ce168134d1c.svg",
+    "screen": "6:1688",
+    "sourceVariable": "imgContainer3",
+    "width": 10,
+    "height": 5,
+    "local": "assets/figma/f6_1688_container3.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1688_container3.png",
+    "sha256": "dc8d551fcb62c6a58b7ec118efa61fa895e09870a9519abeb20278529feed834",
+    "nodes": [
+      "6:1735"
+    ]
+  },
+  {
+    "name": "f6_1688_container4",
+    "url": "https://www.figma.com/api/mcp/asset/5de79ca0-3fe1-40d9-a92e-48a502dfcb1c.svg",
+    "screen": "6:1688",
+    "sourceVariable": "imgContainer4",
+    "width": 20,
+    "height": 20,
+    "local": "assets/figma/f6_1688_container4.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1688_container4.png",
+    "sha256": "5c15ce726d14e3399db889c651a2a086e7f4aecbf39deb7a79da9ae8a85e618a",
+    "nodes": [
+      "6:1742"
+    ]
+  },
+  {
+    "name": "f6_1688_container5",
+    "url": "https://www.figma.com/api/mcp/asset/d45eb553-cd3e-4dd8-8e8e-8c021dbe9092.svg",
+    "screen": "6:1688",
+    "sourceVariable": "imgContainer5",
+    "width": 18,
+    "height": 18,
+    "local": "assets/figma/f6_1688_container5.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1688_container5.png",
+    "sha256": "8fed933d5a1a86610e7758f40e1e766ffcbf770ba63a9ab64072803f4bbf5410",
+    "nodes": [
+      "9:2080"
+    ]
+  },
+  {
+    "name": "f6_1688_container6",
+    "url": "https://www.figma.com/api/mcp/asset/5798098b-97b0-4300-9635-412bf9310cb4.svg",
+    "screen": "6:1688",
+    "sourceVariable": "imgContainer6",
+    "width": 24,
+    "height": 18,
+    "local": "assets/figma/f6_1688_container6.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1688_container6.png",
+    "sha256": "ff15dfcef7a2b040934b593096a8926e14510d9e991f301c4e72f1460f2ca92c",
+    "nodes": [
+      "9:2086"
+    ]
+  },
+  {
+    "name": "f6_1688_container7",
+    "url": "https://www.figma.com/api/mcp/asset/5f8c3da0-82bc-4710-9676-d57d18d349e0.svg",
+    "screen": "6:1688",
+    "sourceVariable": "imgContainer7",
+    "width": 22,
+    "height": 22,
+    "local": "assets/figma/f6_1688_container7.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f6_1688_container7.png",
+    "sha256": "167dee8141d2564a7b12649115b91b01488589611b28945a5d3ae83093b14828",
+    "nodes": [
+      "9:2092"
+    ]
+  },
+  {
+    "name": "f25_2305_current_location_map",
+    "url": "https://www.figma.com/api/mcp/asset/73d075c1-0abd-4599-b35e-a97aba9a1e04.png",
+    "screen": "25:2305",
+    "sourceVariable": "imgCurrentLocationMap",
+    "width": 512,
+    "height": 512,
+    "local": "assets/figma/f25_2305_current_location_map.png",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2305_current_location_map.png",
+    "sha256": "c865d45f2611da599841ad70105bead6231e45260abedd2e91c5b167290b0a95",
+    "nodes": [
+      "25:2307"
+    ]
+  },
+  {
+    "name": "f25_2305_container",
+    "url": "https://www.figma.com/api/mcp/asset/6290e0b9-891c-4755-a4e1-7b0af2d84ce2.svg",
+    "screen": "25:2305",
+    "sourceVariable": "imgContainer",
+    "width": 16,
+    "height": 20,
+    "local": "assets/figma/f25_2305_container.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2305_container.png",
+    "sha256": "e7deeb08d1e44ea419d95f89934ff805facfa82e632b342635d4fa4da8b2dc3d",
+    "nodes": [
+      "25:2311"
+    ]
+  },
+  {
+    "name": "f25_2305_background",
+    "url": "https://www.figma.com/api/mcp/asset/7c689167-1912-421a-9f41-a87411490f61.svg",
+    "screen": "25:2305",
+    "sourceVariable": "imgBackground",
+    "width": 148,
+    "height": 148,
+    "local": "assets/figma/f25_2305_background.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2305_background.png",
+    "sha256": "6469886b94749dab37f68aace2e5e282c91630e5a7dae865dee11096c73a5957",
+    "nodes": [
+      "25:2317"
+    ]
+  },
+  {
+    "name": "f25_2305_svg",
+    "url": "https://www.figma.com/api/mcp/asset/56a2c396-8f32-4473-8b33-5229f3e4c109.svg",
+    "screen": "25:2305",
+    "sourceVariable": "imgSvg",
+    "width": 190,
+    "height": 190,
+    "local": "assets/figma/f25_2305_svg.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2305_svg.png",
+    "sha256": "45a7841a1748e53a9ef028f1a58d1127b13f1712d0d41b1c6a922cf1104ba809",
+    "nodes": [
+      "25:2328"
+    ]
+  },
+  {
+    "name": "f25_2305_container1",
+    "url": "https://www.figma.com/api/mcp/asset/5c0da1e2-3147-4aad-b638-08073706316c.svg",
+    "screen": "25:2305",
+    "sourceVariable": "imgContainer1",
+    "width": 19,
+    "height": 16,
+    "local": "assets/figma/f25_2305_container1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2305_container1.png",
+    "sha256": "18e341f99ebe74c64356e4b15b270750e0cc82357fbd24fbb50d2391bc384a09",
+    "nodes": [
+      "25:2339"
+    ]
+  },
+  {
+    "name": "f25_2343_map",
+    "url": "https://www.figma.com/api/mcp/asset/42ba5030-0b1d-40cb-bcf3-04b970ece010.png",
+    "screen": "25:2343",
+    "sourceVariable": "imgAb6AXuChWcrJ8Hw9D4Gr5AumoaMPyJB7XjfJlIdlR1HayTGrSlh4HvrDodDiUVPrPTyqCoFkZ2QOuAUYp6Ij0XzErVjL1QbUo3OLgqFgfJhlTkyDocgYs0Pa19Yp0Ni36AXqyRCqu3EL6BhC14NyGWzPrsr1FuLwGyt1PyCvij6Jq4H8NDx5VZti9UlHttir50LyWhbNw9O9XQmkCcpUtWdNu4Dlm7HeOKzImymBGa16GgnzFwhiREvTe1VoYxKjVh7CC64",
+    "width": 188,
+    "height": 188,
+    "local": "assets/figma/f25_2343_map.png",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2343_map.png",
+    "sha256": "cc67f827da6eb4ceb51700e9a196bc61fd5cf3d5d5a45ed9e05f3b4de91de3b6",
+    "nodes": [
+      "25:2398"
+    ]
+  },
+  {
+    "name": "f25_2343_container",
+    "url": "https://www.figma.com/api/mcp/asset/dfac72a7-2786-4cce-8b17-21675fd8df4f.svg",
+    "screen": "25:2343",
+    "sourceVariable": "imgContainer",
+    "width": 20,
+    "height": 20,
+    "local": "assets/figma/f25_2343_container.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2343_container.png",
+    "sha256": "dd1ed7ede2d140dea1af4dee0b2dc53c5c6503a6fb21ae36038db31d4024e39a",
+    "nodes": [
+      "25:2359"
+    ]
+  },
+  {
+    "name": "f25_2343_container1",
+    "url": "https://www.figma.com/api/mcp/asset/7f83f1b1-44a3-43db-956c-7aaac52ca45e.svg",
+    "screen": "25:2343",
+    "sourceVariable": "imgContainer1",
+    "width": 16,
+    "height": 20,
+    "local": "assets/figma/f25_2343_container1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2343_container1.png",
+    "sha256": "b63b0e42147dc24bf317b5b33049a9c2aa208a4cf5b0b8929477f16bf050f859",
+    "nodes": [
+      "25:2386"
+    ]
+  },
+  {
+    "name": "f25_2343_container2",
+    "url": "https://www.figma.com/api/mcp/asset/7e787b2b-2f79-4b11-8033-0df3dbb44e24.svg",
+    "screen": "25:2343",
+    "sourceVariable": "imgContainer2",
+    "width": 10.5,
+    "height": 10.5,
+    "local": "assets/figma/f25_2343_container2.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2343_container2.png",
+    "sha256": "e67700043383eadaf43c883e4625e08df5fea1d9acaa60de6444b64b60274c88",
+    "nodes": [
+      "25:2395"
+    ]
+  },
+  {
+    "name": "f25_2343_container3",
+    "url": "https://www.figma.com/api/mcp/asset/690125b0-44be-4411-aaaf-f6e7c66446a7.svg",
+    "screen": "25:2343",
+    "sourceVariable": "imgContainer3",
+    "width": 11.6667,
+    "height": 11.6667,
+    "local": "assets/figma/f25_2343_container3.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2343_container3.png",
+    "sha256": "d558dcdf25d4b874fbb1a1c618abbaf346e3993fe78479190aa93a5e130eb6a2",
+    "nodes": [
+      "25:2413",
+      "25:2427"
+    ]
+  },
+  {
+    "name": "f25_2343_container4",
+    "url": "https://www.figma.com/api/mcp/asset/18e8f1dd-035d-42f2-9e9d-185bf4e76768.svg",
+    "screen": "25:2343",
+    "sourceVariable": "imgContainer4",
+    "width": 9.33333,
+    "height": 9.33333,
+    "local": "assets/figma/f25_2343_container4.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2343_container4.png",
+    "sha256": "398243f201ee455e14a89fbec1f9e893b6fd250ce210bdde2532ade208c26e3d",
+    "nodes": [
+      "25:2442"
+    ]
+  },
+  {
+    "name": "f25_2343_container5",
+    "url": "https://www.figma.com/api/mcp/asset/ad1f08ea-0b34-48e9-a647-0b129f825f8b.svg",
+    "screen": "25:2343",
+    "sourceVariable": "imgContainer5",
+    "width": 20,
+    "height": 20,
+    "local": "assets/figma/f25_2343_container5.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2343_container5.png",
+    "sha256": "512211003c850687e0cc54a735701ddae68140cab7347f741ac77dba9a41bed8",
+    "nodes": [
+      "25:2451"
+    ]
+  },
+  {
+    "name": "f25_2474_group1",
+    "url": "https://www.figma.com/api/mcp/asset/6bd2bd15-b489-41ed-aede-23865323e94c.svg",
+    "screen": "25:2474",
+    "sourceVariable": "imgGroup1",
+    "width": 80,
+    "height": 100,
+    "local": "assets/figma/f25_2474_group1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2474_group1.png",
+    "sha256": "767a9d85a778e72d6e313218391323c78c341f4027c27ff2662c5aed03247c29",
+    "nodes": [
+      "25:2524"
+    ]
+  },
+  {
+    "name": "f25_2474_icon",
+    "url": "https://www.figma.com/api/mcp/asset/ef6d8ccb-1e80-43bd-9120-f58e0b32c5c4.svg",
+    "screen": "25:2474",
+    "sourceVariable": "imgIcon",
+    "width": 80,
+    "height": 100,
+    "local": "assets/figma/f25_2474_icon.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2474_icon.png",
+    "sha256": "8dd0aceaead5e0794811aaa5987d4218098c41f9cee249cc64ba211ac39ff803",
+    "nodes": [
+      "25:2495"
+    ]
+  },
+  {
+    "name": "f25_2474_icon1",
+    "url": "https://www.figma.com/api/mcp/asset/1224247b-2f32-48c8-b6a7-5132f16a4fe0.svg",
+    "screen": "25:2474",
+    "sourceVariable": "imgIcon1",
+    "width": 40.75,
+    "height": 30.0625,
+    "local": "assets/figma/f25_2474_icon1.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2474_icon1.png",
+    "sha256": "23b3c020e7edf27d7583fbcfdde4dab8921aaad92323b8066fa79ba2e831dca2",
+    "nodes": [
+      "25:2497"
+    ]
+  },
+  {
+    "name": "f25_2474_background",
+    "url": "https://www.figma.com/api/mcp/asset/aaccfb66-040a-47f7-84ae-91281eedf94f.svg",
+    "screen": "25:2474",
+    "sourceVariable": "imgBackground",
+    "width": 34,
+    "height": 34,
+    "local": "assets/figma/f25_2474_background.svg",
+    "resource": "shared/src/commonMain/composeResources/drawable/f25_2474_background.png",
+    "sha256": "35610e7d555c4ecee837fbf7004f2d728fa360045f24db021473c301a911a115",
+    "nodes": [
+      "25:2483"
+    ]
+  }
+]
